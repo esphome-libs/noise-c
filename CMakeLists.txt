@@ -122,6 +122,7 @@ else()
     endif()
     enable_testing()
     add_executable(noise-c-test-unit
+      "tests/unit/test-alloc-failure.c"
       "tests/unit/test-cipherstate.c"
       "tests/unit/test-dhstate.c"
       "tests/unit/test-errors.c"

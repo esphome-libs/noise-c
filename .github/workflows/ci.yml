@@ -51,6 +51,6 @@ jobs:
             -DCMAKE_C_FLAGS="-DNOISE_USE_PROTOCOL_NAME_TABLE=0 -DNOISE_USE_FALLBACK=0 -DNOISE_USE_HFS=0"
           cmake --build build-small --parallel
           # Only the tests that do not name protocols other than the one left
-          build-small/noise-c-test-unit small_build single_protocol cipherstate dhstate errors hashstate randstate
+          build-small/noise-c-test-unit alloc_failure small_build single_protocol cipherstate dhstate errors hashstate randstate
       - name: Test
         run: ctest --test-dir build --output-on-failure --no-tests=error
