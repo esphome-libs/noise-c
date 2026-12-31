@@ -74,6 +74,7 @@ int main(int argc, char *argv[])
     }
 
     /* Run all tests */
+    run(alloc_failure);
     run(cipherstate);
     run(dhstate);
     run(errors);
